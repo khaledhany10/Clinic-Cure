@@ -66,13 +66,13 @@ const Navbar = () => {
           ) : (
             <div className="flex items-center gap-2">
               <button
-                className="bg-transparent border border-Background-Primary-Defult text-Text-Primary-Defult px-4 py-1 rounded hover:bg-Background-Primary-Defult hover:text-white transition-all duration-200"
+                className="bg-transparent border cursor-pointer border-Background-Primary-Defult text-Text-Primary-Defult px-4 py-1 rounded hover:bg-Background-Primary-Defult hover:text-white transition-all duration-200"
                 onClick={() => navigate("/signinEmail")}
               >
                 Sign in
               </button>
               <button
-                className="bg-Background-Primary-Defult border border-Background-Primary-Defult text-white px-4 py-1 rounded hover:bg-Background-Primary-Defult  transition-all duration-200"
+                className="bg-Background-Primary-Defult cursor-pointer border border-Background-Primary-Defult text-white px-4 py-1 rounded hover:bg-Background-Primary-Defult  transition-all duration-200"
                 onClick={() => navigate("/signup")}
               >
                 Sign Up
